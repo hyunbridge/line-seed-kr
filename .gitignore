@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+.fleet/
+*.swp
+*.swo
+*~
+
+# AI coding agents / local tooling
+.codex/
+.agents/
+.cursor/
+.continue/
+.windsurf/
+.github/copilot/
+
+# Local source inputs
+source/woff2/
+source/*.ttf
+source/*.otf
+source/*.zip
